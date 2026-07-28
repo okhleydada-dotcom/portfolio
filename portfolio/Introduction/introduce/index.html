@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自己紹介 | 山田 太郎</title>
+    <style>
+        /* 全体のスタイル */
+        body {
+            font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f7f6;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* コンテンツを囲む枠 */
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        /* ヘッダー部分 */
+        header {
+            text-align: center;
+            border-bottom: 2px solid #eaeaea;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            margin: 0 0 10px 0;
+            color: #2c3e50;
+            font-size: 2em;
+        }
+
+        header p {
+            margin: 0;
+            color: #7f8c8d;
+            font-size: 1.1em;
+        }
+
+        /* 各セクションのスタイル */
+        .section {
+            margin-bottom: 35px;
+            background-color: beige;
+        }
+
+        .section h2 {
+            color: #34495e;
+            border-left: 5px solid #3498db;
+            padding-left: 10px;
+            font-size: 1.3em;
+        }
+
+        /* プロフィール欄の横並び設定 */
+        .profile-flex {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            align-items: center;
+        }
+
+        /* アイコン画像のプレースホルダー */
+        .profile-image {
+            width: 200px;
+            height: 200px;
+            background-color: #e0e0e0;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #888;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        /* 画像のサイズ調整（ちょうせい） */
+        .setimg {
+            width: 200px;
+            height: 150px;
+        }
+
+        .position {
+            display: flex;
+            justify-content: space-around;
+        }
+        /* リストのスタイル */
+        ul {
+            list-style-type: square;
+            padding-left: 20px;
+        }
+
+        ul li {
+            margin-bottom: 8px;
+        }
+
+        a {
+            color: #3498db;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* フッター */
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eaeaea;
+            color: #bdc3c7;
+            font-size: 0.9em;
+        }
+
+        /* スマートフォン向けの設定 */
+        @media (max-width: 600px) {
+            .container {
+                margin: 20px;
+                padding: 20px;
+            }
+
+            .profile-flex {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .section h2 {
+                text-align: left;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <h1>ラマ　ニラジ</h1>
+            <p>横浜医療秘書&IT専門学校</p>
+            <p>T1Bクラス</p>
+        </header>
+
+        <div class="section profile-flex">
+            <img src="S__3080196.jpg" class="profile-image">
+            <div class="profile-info">
+                <h2>基本情報</h2>
+                <p><strong>氏名:</strong> ラマニラジ）</p>
+                <p><strong>母国:</strong>ネパール（Nepal）</p>
+                <p><strong>所在地:</strong>ネパールカトマンズ　</p>
+                <p><strong>趣味:</strong> サッカー観戦・旅行・食べ歩き</p>
+            <img src="/boudhanath-stupa-at-sunset.jpg" alt="" class="ktm-image">
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>私について</h2>
+            <p>はじめまして！ネパールから来ました。サッカーを観戦することが好きです。いつでも食べ歩きできるようにダイエット頑張っています。
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>好きな食べ物</h2>
+            <ul>
+                <li>モモ</li>
+                <li>パにプリ</li>
+                <li>ちゃたぱて</li>
+                <li>寿司</li>
+                <li>ラーメン</li>
+                <img src="/momo.jpg"
+            </ul>
+        </div>
+        <div class="position">
+            <div class="section">
+                <h2>好きなもの</h2>
+                <p>バイク</p>
+                <img src="/kawasaki-ninja-h2r-6189686_1280.jpg"setimg">
+            </div>
+
+            <div class="section">
+                <h2>好きな母国の場所・食べ物</h2>
+                <p>ディズニーランド</p>
+                <img src="/0428/img/sika.jpg" alt="鹿の画像" class="setimg">
+            </div>
+
+            <div class="section">
+                <h2>日本でやりたいこと</h2>
+                <p>全国各地を食べ歩き</p>
+                <img src="/0428/img/tabearuki.jpg" alt="食べ歩きの画像" class="setimg">
+            </div>
+        </div>
+
+        <div class="footer">
+            &copy; 2026 Hiroki Tada. All Rights Reserved.
+        </div>
+    </div>
+
+</body>
+
+</html>
